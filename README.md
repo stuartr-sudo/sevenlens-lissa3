@@ -1,4 +1,6 @@
-# SevenLens × Lissa — Materials Intake
+# SevenLens × Melissa — Materials Intake
+
+> **Melissa — just open [START-HERE.md](START-HERE.md).** It's one step. Your AI does the rest.
 
 Welcome! This repo is the **drop-box for everything SevenLens needs to build and optimize
 your ecommerce store**. You (or your AI assistant) add materials here; SevenLens pulls from
