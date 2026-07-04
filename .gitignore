@@ -1,0 +1,11 @@
+# Never commit secrets — access is arranged by separate email, not through this repo
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# OS noise
+.DS_Store
+Thumbs.db
